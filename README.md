@@ -28,9 +28,9 @@ Specializing in Hardened AWS Cloud Infrastructure, Kubernetes CKA, Infrastructur
   * **Kernel Detection:** Falco with `modern_ebpf` driver intercepting unauthorized container syscalls.
   * **Sub-Second MTTR (<1s):** Automated webhook isolating compromised workloads via Calico quarantine NetworkPolicies.
 
-- **[datasecops-lakehouse](https://github.com/Jira-saki/datasecops-lakehouse)** `Privacy Engineering / FinOps`
-  * **Zero-Idle-Cost Lakehouse:** Serverless S3/Glue/Athena pipeline with zero crawler runtime via Partition Projection (0.50 KB scan queries).
-  * **APPI/GDPR Compliance:** Ingestion-time salted SHA-256 PII pseudonymization with non-blocking DLQ Parquet routing.
+- **[datasecops-lakehouse](https://github.com/Jira-saki/datasecops-lakehouse)** `Cloud Data Pipeline / Cost Efficiency`
+  * **Zero-Idle-Cost Lakehouse:** Zero-idle-cost query setup using Partition Projection without scheduled crawlers (0.50 KB scan queries).
+  * **APPI/GDPR Compliance:** Ingestion & Routing Workflow: Salted SHA-256 pseudonymization during ingestion with non-blocking Dead-Letter Queue (DLQ) Parquet routing.
  
 - **[k8s-logging-pipeline](https://github.com/Jira-saki/k8s-logging-pipeline)** Enterprise Observability / Cloud Security (AWS EKS & IRSA)
   - **Dual-Destination Pipeline:** Unified container log ingestion using Fluent Bit (DaemonSet) streaming simultaneously to in-cluster Grafana Loki and Amazon CloudWatch Logs.
