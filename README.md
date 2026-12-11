@@ -2,7 +2,7 @@
 
 # Hi there 👋 I'm Jirasak (Jira)
 
-**Cloud Platform, DevSecOps & Data Infrastructure Engineer | SRE**  
+### Cloud Platform, DevOps &  Infrastructure Engineer 
 Currently based in Osaka 🇯🇵 *(Relocating to Tokyo / Chiba area)*  
 Specializing in Hardened AWS Cloud Infrastructure, Kubernetes CKA, Infrastructure as Code (Terraform). Driven by Runtime Defense, FinOps, and GitOps principles.
 
@@ -17,7 +17,7 @@ Specializing in Hardened AWS Cloud Infrastructure, Kubernetes CKA, Infrastructur
  
 - **[ai-infra-poc](https://github.com/Jira-saki/ai-infra-poc)** `AI Platform / DevSecOps`
   * **Shift-Left Security:** Automated Checkov (36/36 passed) and Trivy gates triaging baseline CVEs to 0.
-  * **Hardened Node Baseline:** Ephemeral Bottlerocket EKS with IMDSv2 and KMS CMK; capped at < ¥1,000 per test run via Spot lifecycle.
+  * **Hardened Node Baseline:** Ephemeral Bottlerocket EKS with IMDSv2 and KMS CMK; capped at under ¥1,000 per test run via Spot lifecycle.
 
 - **[cloud-workload-modernization-platform](https://github.com/Jira-saki/cloud-workload-modernization-platform)** Enterprise Platform / Zero-Trust GKE
   - **Architecture:** Enterprise reference blueprint migrating legacy multi-tenant workloads to immutable GKE (Container-Optimized OS, Workload Identity).
@@ -75,7 +75,7 @@ Specializing in Hardened AWS Cloud Infrastructure, Kubernetes CKA, Infrastructur
 **Active Credentials**
 - ☸️ **Certified Kubernetes Administrator (CKA)** — *Linux Foundation* (Score: 84% · Aug 2026)
 - ☁️ **AWS Certified Solutions Architect – Associate (SAA-C03)** — *Amazon Web Services* (Jan 2026 – Jan 2029)
-- 🛡️ **Google Cybersecurity Specialization** — *Google* (Issued: Oct 2024)
 
 **In Active Preparation**
-- 📊 **AWS Certified Security Specialty (SCS)** — *Amazon Web Services* (Target: JAN 2027)
+- 📊 **AWS Certified CloudOps Engineer Associate (SOA-C03)** — *Amazon Web Services* (Target: JAN 2027)
+- ☸️ **Certified Kubernetes Security Specialty (CKS)** — *Linux Foundation* (Target · FEB 2027)
