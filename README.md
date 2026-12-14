@@ -14,10 +14,6 @@ Specializing in Hardened AWS Cloud Infrastructure, Kubernetes CKA, Infrastructur
 - **[Cloud-Native-Hardened-Infrastructure](https://github.com/Jira-saki/Cloud-Native-Hardened-Infrastructure)** Enterprise AWS EKS / DevSecOps & SRE
   - **Hardened EKS & Immutability:** Immutable Bottlerocket OS (Zero-SSH via SSM Session Manager / `sheltie`), AWS KMS envelope encryption, and IRSA least-privilege pod identity.
   - **Kernel eBPF & Observability:** Ingress microsegmentation enforced natively by AWS VPC CNI eBPF (`default-deny-ingress`) paired with Prometheus/Grafana full-stack observability (4,635 reqs at 0% error rate on k6 spike test).
- 
-- **[ai-infra-poc](https://github.com/Jira-saki/ai-infra-poc)** `AI Platform / DevSecOps`
-  * **Shift-Left Security:** Automated Checkov (36/36 passed) and Trivy gates triaging baseline CVEs to 0.
-  * **Hardened Node Baseline:** Ephemeral Bottlerocket EKS with IMDSv2 and KMS CMK; capped at under ¥1,000 per test run via Spot lifecycle.
 
 - **[cloud-workload-modernization-platform](https://github.com/Jira-saki/cloud-workload-modernization-platform)** Enterprise Platform / Zero-Trust GKE
   - **Architecture:** Enterprise reference blueprint migrating legacy multi-tenant workloads to immutable GKE (Container-Optimized OS, Workload Identity).
@@ -27,10 +23,6 @@ Specializing in Hardened AWS Cloud Infrastructure, Kubernetes CKA, Infrastructur
 - **[k8s-incident-containment-remediation](https://github.com/Jira-saki/k8s-incident-containment-remediation)** `Runtime Security / eBPF`
   * **Kernel Detection:** Falco with `modern_ebpf` driver intercepting unauthorized container syscalls.
   * **Sub-Second MTTR (<1s):** Automated webhook isolating compromised workloads via Calico quarantine NetworkPolicies.
-
-- **[datasecops-lakehouse](https://github.com/Jira-saki/datasecops-lakehouse)** `Cloud Data Pipeline / Cost Efficiency`
-  * **Zero-Idle-Cost Lakehouse:** Zero-idle-cost query setup using Partition Projection without scheduled crawlers (0.50 KB scan queries).
-  * **APPI/GDPR Compliance:** Ingestion & Routing Workflow: Salted SHA-256 pseudonymization during ingestion with non-blocking Dead-Letter Queue (DLQ) Parquet routing.
  
 - **[k8s-logging-pipeline](https://github.com/Jira-saki/k8s-logging-pipeline)** Enterprise Observability / Cloud Security (AWS EKS & IRSA)
   - **Dual-Destination Pipeline:** Unified container log ingestion using Fluent Bit (DaemonSet) streaming simultaneously to in-cluster Grafana Loki and Amazon CloudWatch Logs.
