@@ -51,14 +51,12 @@ Specializing in Hardened AWS Cloud Infrastructure, Kubernetes CKA, Infrastructur
 
 - **Container & Orchestration:** Kubernetes (CKA Certified), Bottlerocket OS, Container-Optimized OS (COS), Karpenter (Spot JIT), Docker, Helm, Distroless
 - **Cloud Infrastructure:** 
-  - **AWS:** EKS, VPC (Flow Logs, Endpoints, Peering), IAM/IRSA, KMS CMK, S3, CloudWatch, AWS Glue, Athena
-  - **GCP:** GKE, Gateway API, Workload Identity, Cloud KMS CMEK, Cloud SQL, Cloud NAT, GCS
-- **DataSecOps & Privacy Engineering:** APPI / GDPR Data Compliance, Salted HMAC-SHA256 Pseudonymization, Apache Parquet (PyArrow), AWS Glue Partition Projection, DuckDB, `dlt`, Non-Blocking Dead Letter Queue (DLQ)
+  - **AWS:** EKS, VPC (Flow Logs, Endpoints, Peering), IAM/IRSA, KMS CMK, S3, CloudWatch
 - **Runtime Security & Networking:** Falco (`modern_ebpf`), Calico CNI (`NetworkPolicy`), Linux Namespaces/cgroups, IMDSv2, Network Telemetry Analysis
-- **IaC & GitOps:** Terraform (Modular Architecture, Remote State Backends, Workspaces), ArgoCD, FinOps / Cloud Cost Optimization
-- **Observability & SRE:** Prometheus Operator, PromQL, Alertmanager (CRD Routing, Inhibition Rules), Grafana, k6 Performance Testing, OpenSearch
+- **IaC & GitOps:** Terraform (Modular Architecture, Remote State Backends, Workspaces), ArgoCD
+- **Observability & SRE:** Prometheus Operator, PromQL, Alertmanager (CRD Routing, Inhibition Rules), Grafana, k6 Performance Testing
 - **Core OS & Scripting:** Linux (Ubuntu/Debian) Administration, POSIX Internals, Kernel Tuning, Bash Scripting, Python, Go
-- **CI/CD & Security Auditing:** GitHub Actions, Trivy (Container CVE Triage), Checkov (IaC SAST), Cosign, `pytest`
+- **CI/CD & Security Auditing:** GitHub Actions, Trivy (Container CVE Triage), Checkov (IaC SAST)
 
 ---
 
